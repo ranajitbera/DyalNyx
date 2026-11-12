@@ -10,6 +10,7 @@ import { Button } from "../components/Button";
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import { ImSpinner2 } from "react-icons/im";
+
 const contactInfo = [
   {
     icon: Mail,
@@ -27,7 +28,7 @@ const contactInfo = [
     icon: MapPin,
     label: "Location",
     value: "Nandigram,Purba Medinipur,721656,West Bengal",
-    href: "https://www.google.com/maps/search/?api=1&query=Nandigram,+Purba+Medinipur,+721656,+West+Bengal",
+    href: "https://www.google.com/maps/search/?api=1&query=Amtala,+Tajpur,+Nandigram,+Purba+Medinipur,+721656,+West+Bengal",
     target: "_blank",
     rel: "noopener noreferrer",
   },
@@ -143,7 +144,7 @@ export const Contact = () => {
                   type="email"
                   className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all"
                   required
-                  placeholder="your@email.com"
+                  placeholder="Enter your email here..."
                   value={formData.email}
                   onChange={(e) =>
                     setFormData({ ...formData, email: e.target.value })

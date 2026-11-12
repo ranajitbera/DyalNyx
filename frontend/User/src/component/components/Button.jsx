@@ -31,7 +31,7 @@ export const Button2 = ({ className = "", size = "default", children }) => {
 
   const classes = `${baseClass} ${sizeClasses[size]} ${className} `;
   return (
-    <a href="/resume/myResume.pdf">
+    <a href="/resume/Resume.pdf">
       <button className={`${classes} cursor-pointer`}>
         <span className="relative flex items-center justify-center gap-2">
           {children}
