@@ -11,7 +11,7 @@ const Footer = () => {
     },
     {
       icon: FaGithub,
-      href: "https://github.com/ranajitbera2006",
+      href: "https://github.com/ranajitbera",
     },
   ];
   return (

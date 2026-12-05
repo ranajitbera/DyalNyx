@@ -26,7 +26,7 @@ const socialLinks = [
   },
   {
     icon: FaGithub,
-    href: "https://github.com/ranajitbera2006",
+    href: "https://github.com/ranajitbera",
   },
 ];
 const skills = [
